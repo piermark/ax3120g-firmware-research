@@ -42,6 +42,7 @@ The patch adds a small ARM preferences module to the main executable. It saves a
 - [Reverse engineering methodology and regional comparison](docs/reverse-engineering.md)
 - [Reproduce RC1 with the offline patcher](docs/build.md)
 - [Implementation and ARM hooks](docs/implementation.md)
+- [DSP profiles, TruVolume HD, EQ and USB audio research](docs/dsp-profiles-and-usb-audio.md)
 - [USB update, service and Bluetooth research](docs/platform.md)
 - [Validation timeline and limitations](docs/validation.md)
 - [ARM preferences source](src/prefs.S)

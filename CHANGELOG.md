@@ -1,5 +1,9 @@
 # Changelog
 
+## DSP profiles and USB audio research
+
+- Adds [DSP profiles and USB audio research](docs/dsp-profiles-and-usb-audio.md): the 39 TA034 processing pages, TruVolume HD bypass flags, EQ and gain slots, and ALAC/Opus USB playback candidates. Documentation only, no change to the v1.0.0 payloads.
+
 ## DTS Preferences Patch v1.0.0 — Stable
 
 - Promote the tested RC1 payloads without changing firmware bytes, checksums, tools or historical file names.
