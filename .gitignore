@@ -1,0 +1,9 @@
+*.img
+*.ubi
+*.bin
+*.zip
+*.ufw
+*.so
+appmainprog
+__pycache__/
+.DS_Store
