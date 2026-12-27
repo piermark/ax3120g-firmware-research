@@ -9,11 +9,11 @@
 - Archive comparison: original/RC1 boot.img, mbl2.img and tee.img match. system.ubi differs. The original and patched laboratory executable have six hook changes, ELF header changes and an 832-byte extension.
 
 ## Physical validation (27 December 2026)
-Owner reports USB upgrade from TA033 to RC1 succeeded after changing the USB drive. Display video confirms TA034, and ARC is shown. Owner reports Virtual:X and DCL retain selected values. Audio works. The video confirms the displayed build identifier but cannot independently establish installed file hashes.
+Owner reports USB upgrade from TA033 to RC1 succeeded after changing the USB drive. Display video confirms TA034, and ARC is shown. Owner reports Virtual:X, Neural:X, DCL and DRC retain selected values after a normal power cycle. See the [field procedure and reset analysis](usb-update-and-reset.md). Audio works. The video confirms the displayed build identifier but cannot independently establish installed file hashes.
 
 ## Remaining tests
 - Full AC power removal and repeated cycles (record explicit results).
-- Neural:X and DRC retention, factory reset, source switching and standby.
+- Factory reset via OPT and Power, source switching and extended standby.
 - Dolby Atmos, DTS:X, Dolby Digital Plus, PCM stereo, Bluetooth, subwoofer and HDMI-CEC behavior.
 - Recovery/rollback, other units, other regional variants.
 - Full from-source rebuild remains outstanding; exact image reproduction from the original archive is now provided by the hash-gated delta patcher.

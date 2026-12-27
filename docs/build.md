@@ -12,6 +12,9 @@ Windows users can replace python3 with py -3. The destination filesystem must su
 The JSON patch describes sparse XOR differences relative to the exact known system.ubi; it contains no complete firmware image. It verifies the original and resulting full-image hashes and preserves the other three image payloads unchanged. The separately published ARM source explains the custom module; this tool does not assemble or relink it. This is a deterministic reproduction of the archived RC1 image contents, not a complete from-source build pipeline.
 
 ## USB and compatibility
+
+See the [USB preparation and field report](usb-update-and-reset.md) for the exact directory layout, timing and safety limits.
+
 The studied updater expects an update directory on a FAT32 USB drive containing boot.img, mbl2.img, system.ubi and tee.img. Remove the USB drive after a completed update according to the applicable service instructions. The project does not automate flashing. Hardware revision and recovery compatibility must be independently established before installation: one Italian unit is confirmed, TA033 backup is absent, and an incompatible update may render a device unusable. No alternate recovery procedure is confirmed. Do not flash if uncertain.
 
 ## Other regions

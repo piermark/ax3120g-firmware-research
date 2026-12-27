@@ -10,6 +10,9 @@ AX3120G (1000), MTK-F, European/Italian unit. Initial TA033, upgraded to TA034. 
 - system.ubi: Linux userspace including /usr/bin/appmainprog and /bin/upgrade_app
 
 ## USB updater
+
+See the [USB preparation and field report](usb-update-and-reset.md) for the exact directory layout, timing and safety limits.
+
 Static analysis of TA034 identified the four required image names below the mounted USB /update/ directory. The updater also contains mount strings /run/media/sda1, /run/media/sdb1 and /run/media/mmcblk1p1. The owner reported a successful update after changing USB flash drive and folder layout. The two changes were not isolated, so the original failure cause is unknown.
 
 | ARM virtual address | Finding |

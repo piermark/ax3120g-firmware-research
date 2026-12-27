@@ -1,5 +1,10 @@
 # Changelog
 
+## USB update and reset guide
+
+- Adds `docs/usb-update-and-reset.md`: USB preparation, the owner-confirmed AUX update sequence, preference checks, Hi-Concerto notes and an untested factory reset analysis.
+- Records Virtual:X, Neural:X, DCL and DRC retention after a normal power cycle on one unit.
+
 ## Regional integration 1.1
 
 - Adds `tools/patch_firmware.py`, a unified entry point for the tested other-region RC1 and an experimental US/Canada/Mexico/UK laboratory image (offline checks only, not for flashing).

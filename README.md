@@ -19,6 +19,8 @@ Rather than hard-coding Virtual:X OFF, RC1 adds a small ARM preferences module t
 | TA033 backup / rollback | Not available or validated |
 
 ## Research map
+
+- [USB update on AUX, settings, Hi-Concerto and experimental factory reset](docs/usb-update-and-reset.md)
 - [Reverse engineering methodology and regional comparison](docs/reverse-engineering.md)
 - [Reproduce RC1 with the offline patcher](docs/build.md)
 - [Implementation and ARM hooks](docs/implementation.md)
