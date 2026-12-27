@@ -2,7 +2,7 @@
 
 An independent reverse-engineering study of the Hisense AX3120G (1000), MediaTek MTK-F soundbar, and a persistence fix for DTS audio preferences.
 
-**Hardware result:** On 27 December 2026, the project owner reported a successful USB upgrade from factory TA033 to the modified TA034 RC1 on one Italian/EU unit. The display was independently read from a video as TA034; the owner confirmed Virtual:X and DCL persistence. This is a single-device result, not manufacturer certification.
+**Hardware result:** On 27 December 2026, the project owner reported a successful USB upgrade from factory TA033 to the modified TA034 RC1 on one Italian/EU unit. The display was independently read from a video as TA034; the owner confirmed that Virtual:X, Neural:X and DCL keep their values after power off. This is a single-device result, not manufacturer certification.
 
 ## Problem
 The factory firmware resets DTS Virtual:X to ON and Dialog Control Level (DCL) to 0 at startup. Users should be able to choose their own settings once and retain them.
@@ -12,8 +12,8 @@ Rather than hard-coding Virtual:X OFF, RC1 adds a small ARM preferences module t
 
 | Component | Status |
 | --- | --- |
-| Virtual:X / DCL | Persistence reported working on one physical unit |
-| Neural:X / DRC | Implemented in the record; separate physical persistence tests not documented |
+| Virtual:X / Neural:X / DCL | Persistence after power off reported working on one physical unit |
+| DRC | Implemented in the record; physical persistence test not documented |
 | MAS comparison | Original ON/ON/ON vs patched OFF/ON/OFF in emulation |
 | Kernel, bootloader, TEE | Byte-identical to the input TA034 package |
 | Dolby Atmos / HDMI / surround | Not deliberately patched; full audio regression testing outstanding |
