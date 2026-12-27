@@ -1,5 +1,11 @@
 # Changelog
 
+## Regional integration 1.1
+
+- Adds `tools/patch_firmware.py`, a unified entry point for the tested other-region RC1 and an experimental US/Canada/Mexico/UK laboratory image (offline checks only, not for flashing).
+- Adds the read-only `tools/regional_research.py` analyzer and the archived linked RC1 module (`tools/rc1-module.json`).
+- Documents the regional port methodology and a post-update subwoofer re-pairing note.
+
 ## Research package 1.0
 
 - Documents the original Virtual:X startup default and six ARM hook sites.

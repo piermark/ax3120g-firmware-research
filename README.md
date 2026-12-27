@@ -28,6 +28,8 @@ Rather than hard-coding Virtual:X OFF, RC1 adds a small ARM preferences module t
 - [ARM preferences source](src/prefs.S)
 - [Laboratory adapter](src/lab_adapter.S) and [test harness](src/lab_verify.c)
 - [Read-only archive verifier](tools/verify_package.py)
+- [Regional integration v1.1](README-INTEGRATION.md): unified entry point, US/CA/MX/UK offline-only port ([methodology](docs/regional-port-v1.1.md))
+- [Post-update subwoofer re-pairing note](docs/subwoofer-repairing.md)
 
 ## Scope and use
 This repository contains research documentation, custom source and verification tools only. It does **not** contain original or modified firmware images, vendor libraries, device dumps, private device identifiers or recordings. The supplied ARM source is the archived laboratory module, associated with the patched application used for the RC1 comparison. The offline patcher reconstructs the exact RC1 image contents from an independently obtained original archive. The full from-source firmware rebuild pipeline is not included. No firmware ZIP is distributed here.
