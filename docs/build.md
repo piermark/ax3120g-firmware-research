@@ -1,4 +1,6 @@
-# Reproduce RC1 locally
+# Reproduce v1.0.0 locally
+
+The patch release preserves the exact RC1 payloads. Keep all RC1 filenames and expect the verifier to print `TA034 RC1`. Check [model compatibility](compatibility.md) before building.
 
 Python 3.10+ (standard library only). Obtain the exact TA034 original archive from an authorized source. No vendor firmware is included or downloaded automatically.
 

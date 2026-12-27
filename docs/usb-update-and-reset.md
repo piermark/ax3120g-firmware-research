@@ -1,5 +1,7 @@
 # Hisense AX3120G (1000) • USB update, settings and reset
 
+**v1.0.0 uses the same four images as RC1.** Existing RC1 users can skip installation. Check [model compatibility](compatibility.md) first.
+
 **Tested on one Italian AX3120G (1000), MTK-F, originally running TA033.** The owner installed the community TA034 RC1 build from the `For_other_region` package. This guide records that experience and the findings from static analysis. Hisense has not certified this modification.
 
 > **Risk of permanent failure.** There is no verified TA033 backup, downgrade procedure or emergency USB recovery. A factory reset cannot be relied on to restore firmware or recover a failed flash. If the hardware revision, regional package or integrity checks are uncertain, stop here.

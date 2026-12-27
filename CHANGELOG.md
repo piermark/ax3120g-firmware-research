@@ -1,5 +1,11 @@
 # Changelog
 
+## DTS Preferences Patch v1.0.0 — Stable
+
+- Promote the tested RC1 payloads without changing firmware bytes, checksums, tools or historical file names.
+- Document the 27 December 2026 hardware report and [model compatibility](docs/compatibility.md).
+- Keep regional research versioning independent. See [release notes](RELEASE-v1.0.0.md).
+
 ## USB update and reset guide
 
 - Adds `docs/usb-update-and-reset.md`: USB preparation, the owner-confirmed AUX update sequence, preference checks, Hi-Concerto notes and an untested factory reset analysis.

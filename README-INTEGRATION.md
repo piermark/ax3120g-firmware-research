@@ -3,13 +3,13 @@
 > **Hardware testing**
 > We installed and tested only the European TA034 RC1 build (`For_other_region`) on one Hisense AX3120G (1000) MTK-F in Italy. We checked the US, Canada, Mexico and UK variant offline only. We have never installed that variant on a soundbar. Do not flash the experimental image.
 
-This add-on extends the v1.0 source repository. Merge the contents of this ZIP into the root of the existing repository; it adds new files and does not replace the original patcher.
+The regional research tools have their own version history. Patch v1.0.0 preserves the RC1 payloads. See [model compatibility](docs/compatibility.md).
 
 ## Regional status
 
 | Firmware label | Status | Output |
 |---|---|---|
-| TA034 For_other_region | RC1 tested on one Italian unit | Exact archived RC1 ZIP image payloads |
+| TA034 For_other_region | Stable v1.0.0 (RC1 payloads), one Italian unit | Exact archived RC1 ZIP image payloads |
 | TA034 For US, Canada, Mexico, and the UK | Experimental port, checks pass offline only | Laboratory ELF / system.ubi, **not for flashing** |
 | Any other original | Unsupported | No patch output |
 

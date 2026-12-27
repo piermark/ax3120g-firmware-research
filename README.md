@@ -1,21 +1,39 @@
-# AX3120G firmware research
+# AX3120G DTS Preferences Patch
+
+![Stable v1.0.0](https://img.shields.io/badge/patch-v1.0.0%20stable-green) ![Hardware tested on one unit](https://img.shields.io/badge/hardware-1%20unit%20tested-blue) ![ARMv7](https://img.shields.io/badge/architecture-ARMv7-blue) ![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue) ![MIT License](https://img.shields.io/badge/license-MIT-green)
 
 An independent reverse-engineering study of the Hisense AX3120G (1000), MediaTek MTK-F soundbar, and a persistence fix for DTS audio preferences.
 
-**Hardware result:** On 27 December 2026, the project owner reported a successful USB upgrade from factory TA033 to the modified TA034 RC1 on one Italian/EU unit. The display was independently read from a video as TA034; the owner confirmed that Virtual:X, Neural:X, DCL and DRC keep their values after power off. This is a single-device result, not manufacturer certification.
+**Already running RC1? No reflash is needed.** The four v1.0.0 image payloads are byte-identical to RC1. The verifier still reports `TA034 RC1`. The stable designation covers preference retention on the tested configuration.
+
+[Release notes](RELEASE-v1.0.0.md) · [Build locally](docs/build.md) · [USB guide](docs/usb-update-and-reset.md) · [Compatibility evidence](docs/compatibility.md)
+
+## Check your model first
+
+| Model and package | Status | Evidence |
+| --- | --- | --- |
+| AX3120G (1000) MTK-F, TA034 `For_other_region` | **Stable v1.0.0** | One Italian unit upgraded from TA033. Exact input hashes required. |
+| AX3120G (1000), TA034 US / Canada / Mexico / UK | Experimental | Offline reconstruction only. Do not flash. |
+| AX3125H | Unsupported | Separate `spupdate.bin` package |
+| AX5120G | Unsupported | Separate `ax5120.ufw` package |
+| AX5125H | Unsupported | Separate `spupdate.bin` package |
+| Other revisions, models or unknown builds | Unsupported | No validated patch |
+
+The project provides a patch and tools. Obtain the exact original TA034 archive independently. A wrong image can permanently disable the soundbar. No TA033 rollback has been demonstrated.
 
 ## Problem
 The factory firmware resets DTS Virtual:X to ON and Dialog Control Level (DCL) to 0 at startup. Users should be able to choose their own settings once and retain them.
 
 ## Solution
-Rather than hard-coding Virtual:X OFF, RC1 adds a small ARM preferences module to the main executable. It saves and reloads Virtual:X, Neural:X, DCL and DRC; it validates the record before using it and clears it at the existing reset hook. The original default remains the fallback. No new audio-processing algorithm is introduced.
+The patch adds a small ARM preferences module to the main executable. It saves and reloads Virtual:X, Neural:X, DCL and DRC; it validates the record before using it and clears it at the existing reset hook. The original default remains the fallback. No new audio-processing algorithm is introduced.
 
 | Component | Status |
 | --- | --- |
 | Virtual:X / Neural:X / DCL / DRC | Persistence after power off reported working on one physical unit |
 | MAS comparison | Original ON/ON/ON vs patched OFF/ON/OFF in emulation |
 | Kernel, bootloader, TEE | Byte-identical to the input TA034 package |
-| Dolby Atmos / HDMI / surround | Not deliberately patched; full audio regression testing outstanding |
+| Audio, HDMI ARC and subwoofer | Owner reports normal playback and ARC. Manual re-pairing restored the subwoofer. |
+| Dolby Atmos, DTS:X and surround | Full regression tests pending |
 | TA033 backup / rollback | Not available or validated |
 
 ## Research map
