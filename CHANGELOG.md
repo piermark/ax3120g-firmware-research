@@ -1,5 +1,9 @@
 # Changelog
 
+## Audio reverse engineering
+
+- Adds [audio reverse engineering](docs/ax3120g-audio-reverse-engineering.md): input decoding and display labels, Surround and Virtual:X profile selection, the SUR level command, Neural:X/DCL/DRC setters, DSP pages, EQ, gain and USB audio candidates. Documentation only, no change to the v1.0.0 payloads.
+
 ## DSP profiles and USB audio research
 
 - Adds [DSP profiles and USB audio research](docs/dsp-profiles-and-usb-audio.md): the 39 TA034 processing pages, TruVolume HD bypass flags, EQ and gain slots, and ALAC/Opus USB playback candidates. Documentation only, no change to the v1.0.0 payloads.

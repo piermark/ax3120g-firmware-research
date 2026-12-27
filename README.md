@@ -43,6 +43,7 @@ The patch adds a small ARM preferences module to the main executable. It saves a
 - [Reproduce RC1 with the offline patcher](docs/build.md)
 - [Implementation and ARM hooks](docs/implementation.md)
 - [DSP profiles, TruVolume HD, EQ and USB audio research](docs/dsp-profiles-and-usb-audio.md)
+- [Audio reverse engineering: codecs, Surround, Virtual:X and Neural:X](docs/ax3120g-audio-reverse-engineering.md)
 - [USB update, service and Bluetooth research](docs/platform.md)
 - [Validation timeline and limitations](docs/validation.md)
 - [ARM preferences source](src/prefs.S)
